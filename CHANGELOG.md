@@ -2,6 +2,19 @@
 
 Each release works with the AI Knowledge Fabric versions of the same major (`1.x` with `1.x`).
 
+## 1.5.0 - 2026-12-18
+
+- Model presets and context sizes: show, detect and set how much text a model can take at once (its context
+  size), and list, create, change and remove presets, which are named sets of model settings on an AI server. A
+  new RAG or GraphRAG topic can start from a preset, and a topic's models can take a preset's latest changes.
+  Claude never guesses a context size: a newly chosen model needs a preset or a known size. Needs an instance
+  with model presets.
+- Evaluation: resume a run that stopped before its last question. It asks the questions the run never reached
+  and the ones that failed, in the same run.
+- Kubernetes: list, show, create, change, copy and remove Kubernetes profiles, and load one into a RAG or
+  GraphRAG topic. Claude changes a topic's Kubernetes settings only when you ask. Needs an instance that runs on
+  Kubernetes.
+
 ## 1.4.0 - 2026-11-27
 
 - Pipeline names may now contain digits and hyphens (`-`), for example `Report-2026`. A name must still start
